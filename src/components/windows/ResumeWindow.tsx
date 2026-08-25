@@ -10,12 +10,8 @@ export function ResumeWindow() {
           Resume Preview
         </h2>
         <a
-          href="#"
-          onClick={(e) => {
-            e.preventDefault();
-            // In a real app, this would link to an actual PDF
-            alert('Resume PDF download would start here!');
-          }}
+          href="Meet_Modi_Resume.pdf"
+          download="Meet_Modi_Resume.pdf"
           className="flex items-center gap-2 px-3 py-1.5 text-xs font-medium rounded-xl
                      bg-green-50 dark:bg-green-500/10 
                      text-green-600 dark:text-green-400
@@ -44,11 +40,8 @@ export function ResumeWindow() {
             </p>
           </div>
           <a
-            href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              alert('Resume PDF download would start here!');
-            }}
+            href="Meet_Modi_Resume.pdf"
+            download="Meet_Modi_Resume.pdf"
             className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-xl
                        bg-green-500 text-white hover:bg-green-600 transition-colors shadow-lg
                        shadow-green-500/25"
